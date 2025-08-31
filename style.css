@@ -1,0 +1,14 @@
+div{
+    display: block;
+}
+body{
+    display: flex;
+    text-align: center;
+    
+    justify-content: center;
+    align-items:center;
+}
+
+#textBox{
+    display: block;
+}
